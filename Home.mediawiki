@@ -1,6 +1,6 @@
 = '''Main Page''' =
 
-'''mCLARITY''' ('''M'''acro-molecular '''CL'''assification and '''A'''lignment for high'''R'''esolution '''''I'''n situ'' '''T'''omograph'''Y''') is a collection of gpu accelerated software developed to enable determination of biological structures at resolutions better than 1nm from heterogeneous specimen imaged by cryo-Electron Tomography.
+'''mCLARITY''' ( '''M'''acro-molecular '''CL'''assification and '''A'''lignment for high'''R'''esolution '''''I'''n situ'' '''T'''omograph'''Y''' ) is a collection of gpu accelerated software developed to enable determination of biological structures at resolutions better than 1nm from heterogeneous specimen imaged by cryo-Electron Tomography.
 
 The collective result of my PhD dissertation [LINK] the design paradigm is simple: by using the simplicity of Matlab GPU enabled libraries, it is straightforward to implement well known algorithms in their most accurate form as well as to rapidly prototype new ideas. I hope you find the tools for classification particularly useful, as ''in situ'' structural biology is the real big picture idea. 
 
@@ -12,6 +12,7 @@ The collective result of my PhD dissertation [LINK] the design paradigm is simpl
 * [[Organizing Your Data]]
 
 == feedback ==
+
 
 * bug reports
 * requests
