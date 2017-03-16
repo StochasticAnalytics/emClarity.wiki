@@ -1,0 +1,22 @@
+= Hardware Requirements =
+
+== Must Have ==
+
+12Gb > gpu
+
+== Helpful ==
+
+<code>ssd</code>
+mem
+
+= Software dependencies =
+
+imod
+
+chimera
+
+matlab MCR
+
+= Other =
+
+your brain fool
