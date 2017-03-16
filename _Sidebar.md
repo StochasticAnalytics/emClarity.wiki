@@ -9,13 +9,9 @@
  FAQs
 ## How to: procedural
 ### "Traditional" tomography
- [[tilt-series alignment|Tilt-Series Alignment]]
-
- [[tomogram reconstruction|Tomogram Reconstruction]]
-
- [[ctf estimation|CTF estimation]]
-
- [[ctf correction|CTF correction]]
+ [[ background | Background Tomography]]
+ [[ procedural | Procedural Tomography]]
+ [[ advanced topics | Advanced Tomography ]]
 
 ### "Sub-Tomography"
 
