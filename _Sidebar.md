@@ -15,7 +15,7 @@
 
  [[ctf estimation|CTF estimation]]
 
- [[ctf correction|ctf correction]]
+ [[ctf correction|CTF correction]]
 
 ### "Sub-Tomography"
 
