@@ -2,9 +2,9 @@
 ## Getting up and running:
  [[requirements|Requirements]]
 
- installation
+ [[installation|Installation]]
 
- conventions
+ [[conventions|Conventions]]
 
  FAQs
 ## How to: procedural
