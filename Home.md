@@ -4,4 +4,4 @@ mCLARITY (**M**acromolecular **CL**assification and **A**lignment for high**R**e
 
 The input data are in general 3d and place a significant computational burden on the process. At least one gpu and preferably four or more, each with at least 12Gb of memory are required to run efficiently. 
 
-[[https://github.com/bHimes/mClarity/images/ribo1.png]]
+[[https://github.com/bHimes/publicImages/images/ribo1.png]]
