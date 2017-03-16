@@ -10,11 +10,18 @@
 ## How to: procedural
 ### "Traditional" tomography
  [[ background | Background Tomography]]
+
  [[ procedural | Procedural Tomography]]
+
  [[ advanced topics | Advanced Tomography ]]
+
 
 ### "Sub-Tomography"
 
- [[template matching|Template Matching]]
+ [[ background | Background subTomography]]
 
-## Advanced topics
+ [[ procedural | Procedural subTomography]]
+
+ [[ advanced topics | Advanced subTomography ]]
+
+
