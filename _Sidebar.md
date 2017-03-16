@@ -6,7 +6,7 @@
 
  [[conventions|Conventions]]
 
- FAQs
+ [[FAQs|FAQs]]
 ## How to: procedural
 ### "Traditional" tomography
  [[ background | Background Tomography]]
