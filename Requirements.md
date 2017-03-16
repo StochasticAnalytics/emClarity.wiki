@@ -1,9 +1,11 @@
-# Requirements
+= Hardware =
 
-## Hardware
+you'll need things
 
-Requires gpus mem and the like
+= Third party software = 
 
-## You
+you'll need software
+
+= Your software =
 
 This isn't brainless
