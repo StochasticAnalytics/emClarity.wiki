@@ -1,5 +1,5 @@
 ### Getting up and running:
- requirements
+ [[requirements|Requirements]]
 
  installation
 
