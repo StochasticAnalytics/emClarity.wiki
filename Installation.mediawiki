@@ -1,0 +1,21 @@
+= Matlab MCR =
+
+=== Description ===
+
+The Mathworks(r) software is closed source, however, the do provide the [https://www.mathworks.com/products/compiler/mcr.html Matlab Compiler Runtime] which is required version '''R2015a.''' 
+
+=== Checking the install ===
+
+After following the instructions provided by the Mathworks, you may test your install using the following <code>code</code>
+
+= Third party =
+
+=== IMOD ===
+
+The tomography community owes a large debt to the guys & gals over at UC boulder. We use a number of their programs, in particular for reconstruction of tomograms using local alignments and also for 3d visualization and editing of template matching results.
+
+Imod just had a major new release, and I have not tested against this. Please install a local version of v 4.8.43 with CUDA for your appropriate system from [http://bio3d.colorado.edu/ftp/latestIMOD/ here]
+
+=== Chimera ===
+
+Not strictly essential, but recommended. This is used to perform a local alignment of the eve/odd half-sets prior to FSC calculation when the Fsc_withChimera flag is enabled in the parameter file. Other than this, I just use it for visualization. Tested agains version 11.1.2 from [https://www.cgl.ucsf.edu/chimera/download.html here]
