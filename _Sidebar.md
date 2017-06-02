@@ -8,20 +8,12 @@
 
  [[FAQs|FAQs]]
 ## How to: procedural
-### "Traditional" tomography
- [[ background | Background Tomography]]
 
- [[ procedural | Procedural Tomography]]
+ [[tutorials|Tutorial videos]]
 
- [[ advanced topics | Advanced Tomography ]]
+ [[user guides|User guides]]
 
+ [[dev guides|Developer guides]]
 
-### "Sub-Tomography"
-
- [[ background | Background subTomography]]
-
- [[ procedural | Procedural subTomography]]
-
- [[ advanced topics | Advanced subTomography ]]
 
 
