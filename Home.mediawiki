@@ -10,7 +10,7 @@
 Information is grouped into three primary categories:
 
 1) Instructional videos
-    ''The quickest way to get up and running.''
+    _The quickest way to get up and running._
 2) User guides
     ''More thorough discussion of features and the theory behind them.''
 3) Developer guides
