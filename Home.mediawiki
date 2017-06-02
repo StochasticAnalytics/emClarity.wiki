@@ -16,6 +16,6 @@ The collective result of my PhD dissertation [LINK] the design paradigm is simpl
 
 == Overview ==
 
-
+[[https://github.com/bHimes/publicImages/blob/master/images/flowChart.png]]
 
 
