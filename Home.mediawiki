@@ -3,7 +3,9 @@
 <span style="font-size":200%;>'''emCLARITY'''</span>
 ('''e'''nhanced '''M'''acro-molecular '''CL'''assification and '''A'''lignment for high'''R'''esolution '''''I'''n situ'' '''T'''omograph'''Y''' ) is a collection of gpu accelerated software developed to enable determination of biological structures at resolutions better than 1nm from heterogeneous specimen imaged by cryo-Electron Tomography.
 
+Please have a look at the [[Overview|roadmap]] page to send you on your way.
 
+Bugs and features should be submitted through the "issues" tab above, and general discussion is encouraged through the [[google user group|https://groups.google.com/forum/#!forum/emclarity]].
 
 == Overview ==
 
@@ -16,9 +18,6 @@ Information is grouped into three primary categories:
 3) Developer guides
     _Nuts and bolts behind the scenes_
 
-Please have a look at the [[Overview|roadmap]] page to send you on your way.
-
-Bugs and features should be submitted through the "issues" tab above, and general discussion is encouraged through the [[google user group|https://groups.google.com/forum/#!forum/emclarity]].
 
 
 
