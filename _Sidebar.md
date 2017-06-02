@@ -1,6 +1,6 @@
 [[https://github.com/bHimes/publicImages/blob/master/images/ribo2.png]]
 
- [[emClarity|Home]]
+ [[Homes|emClarity]]
 ## Getting up and running:
  [[requirements|Requirements]]
 
