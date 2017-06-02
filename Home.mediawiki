@@ -7,6 +7,18 @@
 
 == Overview ==
 
+Information is grouped into three primary categories:
+
+1) Instructional videos
+    ''The quickest way to get up and running.''
+2) User guides
+    ''More thorough discussion of features and the theory behind them.''
+3) Developer guides
+    ''Nuts and bolts behind the scenes.''
+
+Please have a look at the [[roadmap|Overview]] page to send you on your way.
+
+Bugs and features should be submitted through the "issues" tab above, and general discussion is encouraged through the [[google user group|https://groups.google.com/forum/#!forum/emclarity]].
 
 
 
