@@ -1,4 +1,4 @@
-= '''emClarity''' =
+
 
 ('''e'''nhanced '''M'''acro-molecular '''CL'''assification and '''A'''lignment for high'''R'''esolution '''''I'''n situ'' '''T'''omograph'''Y''' ) is a collection of gpu accelerated software developed to enable determination of biological structures at resolutions better than 1nm from heterogeneous specimen imaged by cryo-Electron Tomography.
 
