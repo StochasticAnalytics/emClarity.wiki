@@ -10,11 +10,11 @@
 Information is grouped into three primary categories:
 
 1) Instructional videos
-    _The quickest way to get up and running._
+    _The quickest way to get up and running_
 2) User guides
-    ''More thorough discussion of features and the theory behind them.''
+    _More thorough discussion of features and the theory behind them_
 3) Developer guides
-    ''Nuts and bolts behind the scenes.''
+    _Nuts and bolts behind the scenes_
 
 Please have a look at the [[Overview|roadmap]] page to send you on your way.
 
