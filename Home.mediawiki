@@ -5,7 +5,7 @@
 
 The collective result of my PhD dissertation [LINK] the design paradigm is simple: by using the simplicity of Matlab GPU enabled libraries, it is straightforward to implement well known algorithms in their most accurate form as well as to rapidly prototype new ideas. I hope you find the tools for classification particularly useful, as ''in situ'' structural biology is the real big picture idea. 
 
-With the exceptions of Protomo and RELION, all other major subtomogram software is written or derived from programs written using MATLAB; I hope this leads to more fluid adoption of ideas tested here, or even better helps to set momentum for the first open-source project for EM.
+
 
 
 == set-up info ==
@@ -14,10 +14,8 @@ With the exceptions of Protomo and RELION, all other major subtomogram software 
 
 * [[Organizing Your Data]]
 
-== feedback ==
+== Overview ==
 
 
-* bug reports
-* requests
-* suggestions
+
 
