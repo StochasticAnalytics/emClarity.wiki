@@ -11,11 +11,11 @@ Bugs and features should be submitted through the "issues" tab above, and genera
 
 Information is grouped into three primary categories:
 
-1) Instructional videos
+1)  Tutorial videos
     _The quickest way to get up and running_
-2) User guides
+2)   User guides
     _More thorough discussion of features and the theory behind them_
-3) Developer guides
+3)   Developer guides
     _Nuts and bolts behind the scenes_
 
 
