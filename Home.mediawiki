@@ -6,7 +6,7 @@ Please have a look at the [[Overview|roadmap]] page to send you on your way.
 
 Bugs and features should be submitted through the "issues" tab above, and general discussion is encouraged through the [[google user group|https://groups.google.com/forum/#!forum/emclarity]].
 
-== Overview ==
+=== Overview ===
 
 Information is grouped into three primary categories:
 
