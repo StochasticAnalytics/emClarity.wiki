@@ -1,4 +1,4 @@
-[[https://github.com/bHimes/publicImages/blob/master/images/wikiLink.png]]
+[https://github.com/bHimes/publicImages/blob/master/images/wikiLink.png]
 
 
 ## Getting up and running:
