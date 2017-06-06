@@ -1,2 +1,9 @@
 == Introductory == 
+
+=== Docs ===
+
+[https://github.com/bHimes/publicImages/blob/master/docs/Tutorial_1_getdata.pdf]
+
+=== Videos ===
+
 *[https://www.youtube.com/watch?v=hpYcwvGIGts/  Overview on info related to emClarity]
