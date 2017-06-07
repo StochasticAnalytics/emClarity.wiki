@@ -8,3 +8,4 @@
 
 *[https://www.youtube.com/watch?v=hpYcwvGIGts/  Overview on info related to emClarity]
 *[https://youtu.be/T1daQYxHmy4/ Coarse alignment with Imod/etomo]
+*[https://youtu.be/cC6Ei-L_5yc/ Initial CTF estimation]
