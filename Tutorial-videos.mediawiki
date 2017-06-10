@@ -1,5 +1,7 @@
 == Introductory == 
 
+::<nowiki>***</nowiki>'''''you may need to increase your streaming resolution on YouTube to <u>720p or 1080p</u> in order to read details clearly'''''
+
 === Docs ===
 
 *[https://github.com/bHimes/publicImages/blob/master/docs/Tutorial_1_getdata.pdf Tutorial_vs_0.0.1]
