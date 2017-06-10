@@ -4,7 +4,7 @@
 
 === Docs ===
 
-*[https://github.com/bHimes/publicImages/blob/master/docs/Tutorial_1_getdata.pdf Tutorial_vs_0.0.1]
+*[https://github.com/bHimes/emClarity/docs/emClarity_tutorial_v-0.0.2.pdf Tutorial_vs_0.0.2]
 
 === Videos ===
 
