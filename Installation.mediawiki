@@ -2,7 +2,12 @@
 
 === Description ===
 
-The Mathworks(r) software is closed source, however, the do provide the [https://www.mathworks.com/products/compiler/mcr.html Matlab Compiler Runtime] which is required version '''R2015a.''' 
+The Mathworks(r) software is closed source, however, the do provide the Matlab Compiler Runtime.
+
+For CUDA   7.5 [http://ssd.mathworks.com/supportfiles/downloads/R2016b/deployment_files/R2016b/installers/glnxa64/MCR_R2016b_glnxa64_installer.zip MCR_2016b ] is required.
+
+For CUDA > 8.0
+[http://ssd.mathworks.com/supportfiles/downloads/R2017b/deployment_files/R2017b/installers/glnxa64/MCR_R2017b_glnxa64_installer.zip MCR_2017b] is required.
 
 === Checking the install ===
 
