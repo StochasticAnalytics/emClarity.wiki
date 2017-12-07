@@ -11,6 +11,10 @@ mem
 
 = Software dependencies =
 
+Linux OS
+
+CUDA vs 7.5 or greater. For cards with Pascal architecture (Titan Xp, P100) CUDA vs 8.0 or greater is needed to take full advantage.
+
 imod
 
 chimera
