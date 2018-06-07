@@ -1,3 +1,9 @@
+== ANNOUNCEMENT ==
+
+Cleaning out the repo to make room for the source code. Binaries will be distributed through an external web site, linked in the wiki. Good things are happening!
+
+-Ben
+
 
 == emClarity ==
 ('''e'''nhanced '''M'''acro-molecular '''CL'''assification and '''A'''lignment for high'''R'''esolution '''''I'''n situ'' '''T'''omograph'''Y''' ) is a collection of gpu accelerated software developed to enable determination of biological structures at resolutions better than 1nm from heterogeneous specimen imaged by cryo-Electron Tomography.
