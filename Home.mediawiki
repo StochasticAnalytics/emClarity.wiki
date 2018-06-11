@@ -1,6 +1,13 @@
 == ANNOUNCEMENT ==
 
-Cleaning out the repo to make room for the source code. Binaries will be distributed through an external web site, linked in the wiki. Good things are happening!
+I've uploaded the source code to the repo, which you are welcome to have a look at and tell me where I should have done things better ; )
+
+The new binary for [[emClarity_1_0_0|https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc]] is available, and follows the format you are used to, only now you unzip it rather than pulling it down from git. Please switch to the parameter files as supplied in the docs/exampleParametersAndRunScript
+
+--> You may need to move or delete your mcr cache, usually found at "~/.mcrcache9.3/emClar0"
+
+--> If anybody has the newest arch (Volta, i.e. titan V or V100) please note that matlab has not caught up yet, and unless you change some settings, will compile ALL the GPU code every time you run a program which is awful. While I'll get some notes up on this eventually, please let me know if this is an immediate issue for you.
+
 
 -Ben
 
