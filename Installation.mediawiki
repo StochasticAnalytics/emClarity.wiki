@@ -7,7 +7,7 @@ To make distribution of precompiled versions of emClarity easier, I've started t
 === Download links ===
 Current stable version: [ https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc emClarity_1_0_0] 
 
-Working alpha version: [https://drive.google.com/file/d/1wmsZbHZqmQyqhWbe6bVFWv2_yeMn0dyi/view?usp=sharing emClarity_1_0_1 ]
+Working alpha version: [https://drive.google.com/file/d/1wmsZbHZqmQyqhWbe6bVFWv2_yeMn0dyi/view?usp=sharing emClarity_1_0_2 ]
 
 = Matlab MCR =
 
