@@ -15,7 +15,7 @@ Working alpha version: [https://drive.google.com/file/d/1wmsZbHZqmQyqhWbe6bVFWv2
 
 The Mathworks(r) software is closed source, however, the do provide the Matlab Compiler Runtime.
 
-For CUDA   7.5 [http://ssd.mathworks.com/supportfiles/downloads/R2016b/deployment_files/R2016b/installers/glnxa64/MCR_R2016b_glnxa64_installer.zip MCR_2016b ] is required.
+Only MCR_2017b with CUDA8 or newer is supported.
 
 For CUDA > 8.0
 [http://ssd.mathworks.com/supportfiles/downloads/R2017b/deployment_files/R2017b/installers/glnxa64/MCR_R2017b_glnxa64_installer.zip MCR_2017b] is required.
