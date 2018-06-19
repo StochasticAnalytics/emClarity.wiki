@@ -17,7 +17,8 @@ Go into the folder emClarity/testScripts
 
 Edit the compilation script, a sort of "make" if you will. The following can be whatever you'd like, but please set them to something other than what I use to prevent some confusion.
 
-1) set the suffix for the binary | binaryOutName="1_0_0" --> binaryOutName="myCustomEMC"
+1) set the suffix for the binary     | binaryOutName="1_0_0" --> binaryOutName="myCustomEMC"
+
 2) set the suffix for the run script | scriptOutName=17b --> scriptOutName="myEMC"
 
 You'll see the command called requires that matlab be on your path (and licensed obviously.)
