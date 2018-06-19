@@ -1,4 +1,4 @@
-= GPU related =
+#  GPU related 
 
 **_I am running on Volta architecture and emClarity seems to be slooooow_**
 
