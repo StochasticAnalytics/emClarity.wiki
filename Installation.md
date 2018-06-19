@@ -20,9 +20,9 @@
 To make distribution of precompiled versions of emClarity easier, I've started to share them via google drive. The format of the binary and the run script are the same as before, with the exception that what was previously called "emClarity_2017b" is now "emClarity_1_0_0" or whichever version number we are on. This are in a zipped folder, in the bin directory, alongside all the same same tutorial, suggested parameters, and useful scripts in the docs folder. The source code is also included, but if you want to work on it, use the git repo.
 
 ### Download links
-Current stable version: [ https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc emClarity_1_0_0] 
+Current stable version: [[ emClarity_1_0_0| https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc]]
 
-Working alpha version: [https://drive.google.com/file/d/1wmsZbHZqmQyqhWbe6bVFWv2_yeMn0dyi/view?usp=sharing emClarity_1_0_2 ]
+Working alpha version: [[emClarity_1_0_2 | https://drive.google.com/file/d/1wmsZbHZqmQyqhWbe6bVFWv2_yeMn0dyi/view?usp=sharing]]
 
 ## Compiling from source 
 
