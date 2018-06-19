@@ -16,4 +16,4 @@ Here are the lines I've added to my own ~/.bashrc
 
 `export CUDA_CACHE_DISABLE=0`
 
-`export CUDA_CACHE_PATH='/groups/grigorieff/home/himesb/.matlab/cudaCache`
+`export CUDA_CACHE_PATH='${pathToHome}/.matlab/cudaCache`
