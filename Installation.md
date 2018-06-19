@@ -1,8 +1,17 @@
 # Table Of Contents
-* [emClarity binary](#emClarity-binary)
-  * [Description](#Description)
-  * [Download links](#Download-links)
-* [Compiling from source](#Compiling-from-source)
+* [emClarity binary](#emclarity-binary)
+  * [Description](#description)
+  * [Download links](#download-links)
+* [Compiling from source](##compiling-from-source)
+* [Matlab MCR ](#matlab-mcr)
+  * [Description](##description)
+  * [Checking the install](##checking-the-install)
+* [Third party](#third-party)
+  * [IMOD](##imod)
+  * [Chimera](##chimera)
+
+
+
 
 ## emClarity binary 
 
@@ -31,9 +40,9 @@ You'll see the command called requires that matlab be on your path (and licensed
 
 $ ./mCompile.sh emClarity.m
 
-= Matlab MCR =
+## Matlab MCR 
 
-=== Description ===
+### Description 
 
 The Mathworks(r) software is closed source, however, the do provide the Matlab Compiler Runtime.
 
@@ -42,18 +51,18 @@ Only MCR_2017b with CUDA8 or newer is supported.
 For CUDA > 8.0
 [http://ssd.mathworks.com/supportfiles/downloads/R2017b/deployment_files/R2017b/installers/glnxa64/MCR_R2017b_glnxa64_installer.zip MCR_2017b] is required.
 
-=== Checking the install ===
+### Checking the install 
 
 After following the instructions provided by the Mathworks, you may test your install using the following <code>code</code>
 
-= Third party =
+## Third party 
 
-=== IMOD ===
+### IMOD 
 
 The tomography community owes a large debt to the guys & gals over at UC boulder. We use a number of their programs, in particular for reconstruction of tomograms using local alignments and also for 3d visualization and editing of template matching results.
 
 Imod just had a major new release, and I have not tested against this. Please install a local version of v 4.8.43 with CUDA for your appropriate system from [http://bio3d.colorado.edu/ftp/latestIMOD/ here]
 
-=== Chimera ===
+### Chimera
 
 Not strictly essential, but recommended. This is used to perform a local alignment of the eve/odd half-sets prior to FSC calculation when the Fsc_withChimera flag is enabled in the parameter file. Other than this, I just use it for visualization. Tested agains version 11.1.2 from [https://www.cgl.ucsf.edu/chimera/download.html here]
