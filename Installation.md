@@ -1,15 +1,21 @@
-= emClarity binary =
+# Table Of Contents
+* [emClarity binary](#emClarity-binary)
+  * [Description](#Description)
+  * [Download links](#Download-links)
+* [Compiling from source](#Compiling-from-source)
 
-=== Description ===
+## emClarity binary 
+
+### Description 
 
 To make distribution of precompiled versions of emClarity easier, I've started to share them via google drive. The format of the binary and the run script are the same as before, with the exception that what was previously called "emClarity_2017b" is now "emClarity_1_0_0" or whichever version number we are on. This are in a zipped folder, in the bin directory, alongside all the same same tutorial, suggested parameters, and useful scripts in the docs folder. The source code is also included, but if you want to work on it, use the git repo.
 
-=== Download links ===
+### Download links
 Current stable version: [ https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc emClarity_1_0_0] 
 
 Working alpha version: [https://drive.google.com/file/d/1wmsZbHZqmQyqhWbe6bVFWv2_yeMn0dyi/view?usp=sharing emClarity_1_0_2 ]
 
-= Compiling from source =
+## Compiling from source 
 
 If you would like to compile emClarity from a particular commit, update your local repository to point to proper hash (I'm assuming if you are compiling, you know how to do this.)
 
