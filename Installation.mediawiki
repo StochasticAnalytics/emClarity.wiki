@@ -23,7 +23,7 @@ Edit the compilation script, a sort of "make" if you will. The following can be 
 
 You'll see the command called requires that matlab be on your path (and licensed obviously.)
 
-<$ ./mCompile emClarity.m>
+$ ./mCompile emClarity.m
 
 = Matlab MCR =
 
