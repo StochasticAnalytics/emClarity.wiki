@@ -10,9 +10,9 @@ for every call to emClarity. Fortunately setting a couple of environmental varia
 
 Here are the lines I've added to my own ~/.bashrc
 
-`# On the titan Vs the matlab command gpuDevice takes ~ 3 minutes unless you bump up the cache size
+`# On the titan Vs the matlab command gpuDevice takes ~ 3 minutes unless you bump up the cache size`
 
-#then it is ~ 3 sec`
+`#then it is ~ 3 sec`
 
 `export CUDA_CACHE_MAXSIZE='2147483648'`
 
