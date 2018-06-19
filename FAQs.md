@@ -7,6 +7,9 @@ Matlab pre-compiles all of their gpu code specifically for each arch, and links 
 Here are the lines I've added to my own ~/.bashrc
 
 `# On the titan Vs the matlab command gpuDevice takes ~ 3 minutes unless you bump up the cache size, then it is ~ 3 sec`
+
 `export CUDA_CACHE_MAXSIZE='2147483648'`
+
 `export CUDA_CACHE_DISABLE=0`
+
 `export CUDA_CACHE_PATH='/groups/grigorieff/home/himesb/.matlab/cudaCache`
