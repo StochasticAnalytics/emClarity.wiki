@@ -11,4 +11,45 @@ Given the above description of the Euler angles, the gridvectors calculated in m
 * Matlab 2018b supports spline interpolation on the GPU, and I will be testing this to see if it improves resolution in the final average. 
 </p></details>
 
+# Geometry in .csv .tlt and .mat files
+
+<details><summary>tiltN_aliM_ctf.tlt</summary><p></p></details>
+<details><summary>tiltN_tomoM_binX.csv</summary><p>
+
+This file stores the output from template matching. The euler angles are not used directly, instead the rotation matrix is read in. This is exploited to import orientations from other software. (In testing). Some columns don't have a direct usage under currently distributed functions, but should be specified as follows to remain forward compatible.
+
+1- Unnormalized CCC
+
+2- Binning
+
+3- 0 - n/a
+
+4- particle IDX (unique value per tomogram)
+
+5:9- 1 - n/a
+
+10- 0 - n/a
+
+11- x-coord, from 1 at lower left corner (as viewed in IMOD)
+
+12- y-coord, ""
+
+13- z-coord, "" **ALL are specified at FULL sampling (bin 1)**
+
+14:16- Euler angles
+
+17:25- Rotation matrix (column major) r11,r21,r31,r12,r22,r32,r13,r23,r33
+
+    * Set to all (-1) to import from Protomo (euler angles in 14:16 will be flipped and multiplied by -1)
+    * Set to all (-2) to import from PEET (euler angles in 14:16 will be ....)
+    * Set to all (-3) to import from RELION (euler angles in 14:16 will be ...)
+    * I am working on all three. If you need Dynamo or Pytom let me know.
+
+26- Class idx (all just set to 1)
+
+    * particles set to -9999 are ignored as in PEET
+
+</p></details>
+<details><summary>projectName.mat</summary><p></p></details>
+
 <details><summary></summary><p></p></details>
