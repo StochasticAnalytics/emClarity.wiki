@@ -1,12 +1,12 @@
-== Introductory == 
+# Introductory 
 
-::<nowiki>***</nowiki>'''''you may need to increase your streaming resolution on YouTube to <u>720p or 1080p</u> in order to read details clearly'''''
+_you may need to increase your streaming resolution on YouTube to <u>720p or 1080p</u> in order to read details clearly_
 
-=== Docs ===
+## Docs 
 
-*[https://github.com/bHimes/emClarity/blob/master/docs/emClarity_tutorial_v-1.1.pdf Tutorial_vs_1.1.0]
+* [https://github.com/bHimes/emClarity/blob/master/docs/emClarity_tutorial_v-1.1.pdf (Tutorial_vs_1.1.0  )]
 
-=== Videos ===
+## Videos 
 
 *[https://www.youtube.com/watch?v=hpYcwvGIGts/  Overview on info related to emClarity (4:30)]
 *[https://youtu.be/T1daQYxHmy4/ Coarse alignment with Imod/etomo (30:01)]
