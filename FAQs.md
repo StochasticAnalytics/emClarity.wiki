@@ -63,4 +63,17 @@ Here are the lines I've added to my own ~/.bashrc
 `emClarity skip paramN.m N`
 
 </p></details>
+
+<details><summary>I'm having trouble with template matching, can I import coordinates from some other system?</summary><p>
+
+emClarity is focused on getting high resolution results and the chances are good that if you can't get decent results from template matching, you also won't get very good results from the rest of the pipeline.
+
+That being said, I realize there are good reasons to import coordinates from other software. I am currently working on solutions for:
+* Relion
+* Protomo/i3
+
+If you have other software you'd like to import from, you might prepare the file with the output (positions and angles) a tilt-series, and the information required to reconstruct the tomogram from which your coordinates are aligned. With these, we can work to extend the import function to your software of choice. 
+
+Please note, this is the lowest priority for me. It is probably faster for you to try to figure out WHY template matching isn't working so well, as this will also likely improve your ability to process the data later in the pipeline.
+</p></details>
 <details><summary></summary><p></p></details>
