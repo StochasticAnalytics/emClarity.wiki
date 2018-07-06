@@ -30,6 +30,12 @@ Yes, there are two answers:
 
 </p></details>
 
+<details><summary>When are two particles considered "duplicates"</summary><p>
+
+When running "removeDuplicates" a fraction of the particleRadius is used to determine if two sub-tomograms are overlapping such that the represent the same true particle. 
+
+</p></details>
+
 # Processing related
 
 <details><summary>What exactly is a "cycle" (aka the chicken and the egg)</summary><p>
@@ -116,6 +122,10 @@ No.
 
 </p></details>
 
+<details><summary>Can I remove particles based on CCC score?</summary><p>
 
+Currently no but I will re-enable this feature once I can add an additional test that weights scores based on orientation.
+
+</p></details>
 
 <details><summary></summary><p></p></details>
