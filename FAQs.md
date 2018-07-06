@@ -76,4 +76,18 @@ If you have other software you'd like to import from, you might prepare the file
 
 Please note, this is the lowest priority for me. It is probably faster for you to try to figure out WHY template matching isn't working so well, as this will also likely improve your ability to process the data later in the pipeline.
 </p></details>
-<details><summary></summary><p></p></details>
+
+<details><summary>Why alternate the out-of-plane and in-plane angles?</summary><p>
+
+If you are starting from a reasonably close alignment (30A resolution or so) it has been my experience that you can decouple the out-of-plane and in-plane searches. If you search 100 out of plane angles and 30 in-plane, this would reduce your number of searches by 30x (i.e. much faster.)
+</p></details>
+
+<details><summary>Where are the parameters for the translational search?</summary><p>
+
+The translational variables are refined 2x for each rotation that is searched. These are limited by a fraction of the particle radius, and do not need to be set by the user.
+
+One exception would be helical filaments, where it you may want to have a particle that is larger than one repeat. In that case, the translational search may be further restricted by setting the parameters.
+
+Tmp_eraseMaskType=sphere     (may be sphere, cylinder, or rectangle)
+Tmp_eraseMaskRadius=[radius_x, radius_y, radius_Z]    ( in angstrom )
+</p></details>
