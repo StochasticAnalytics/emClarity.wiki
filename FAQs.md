@@ -18,6 +18,18 @@ Here are the lines I've added to my own ~/.bashrc
 `export CUDA_CACHE_PATH='${pathToHome}/.matlab/cudaCache`
 </p></details>
 
+# Sample related
+
+<details><summary>Is there a limit to the size of particle that may be processed?</summary><p>
+
+Yes, there are two answers:
+
+*_Template matching_* (> 500 KDa): This is more sensitive because the search space is much larger and therefore the noise floor is much higher, requiring a larger particle to get strong peaks. For the gag-hexamer for example, including neighboring hexamers in the reference substantially improves the search results.
+
+*_Sub-tomogram alignment_* (> 200 KDa): This of course depends on a number of factors, but in general the limit will be higher than single-particle because [ Contrary to some rather strong opinions ] a tomogram as they are currently made, do not have the same SNR as a 2d projection of equivalent dose.
+
+</p></details>
+
 # Processing related
 
 <details><summary>What exactly is a "cycle" (aka the chicken and the egg)</summary><p>
@@ -91,3 +103,19 @@ One exception would be helical filaments, where it you may want to have a partic
 Tmp_eraseMaskType=sphere     (may be sphere, cylinder, or rectangle)
 Tmp_eraseMaskRadius=[radius_x, radius_y, radius_Z]    ( in angstrom )
 </p></details>
+
+<details><summary>I don't see an option for limiting resolution during refinement?</summary><p>
+
+All references are filtered using my adaptation of the Single-particle wiener filter, which limits the resolution based on the SSNR estimated in a directional manner via the "gold-standard" FSC. The entire curve is used for this, however beyond a certain point (~0.33, really the "one-bit curve" intersection) the amplitudes are forced to zero.
+
+</p></details>
+
+<details><summary>I would like to use an external reference in the sub-tomogram alignment</summary><p>
+
+No.
+
+</p></details>
+
+
+
+<details><summary></summary><p></p></details>
