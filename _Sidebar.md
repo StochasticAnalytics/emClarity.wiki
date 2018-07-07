@@ -9,6 +9,8 @@
  [[conventions|Conventions]]
 
  [[FAQs|FAQs]]
+
+ [[known issues | KnownIssues]]
 ## How to: procedural
 
  [[tutorials|Tutorial videos]]
