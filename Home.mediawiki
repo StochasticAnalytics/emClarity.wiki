@@ -8,7 +8,7 @@ I'm into the final stages of verifying the new update is working, including:
 * new option for ctf estimation adaption of ctffind4 including an automatic handedness check
 * more accurate 3D-CTF (Ewald sphere) correction
 * fixes for the newer options for ignoring select tilts and automatic generation of exposure statistics (no need for order file.)
-* a number of important bug fixes, including one that was reducing the quality of the anisotropic filtering. [[Here's the expected result | https://drive.google.com/open?id=10jK32bFq55PNn2tLtTtI-TdlEUxGvDiR]] obtained for the yeast 80s tutorial data from EMPIAR 10045. 
+* a number of important bug fixes, including one that was reducing the quality of the anisotropic filtering. [[Here's the expected result (map & one of the half-set masks) | https://drive.google.com/open?id=1Eg6J9ukxJpF6N1KQchrSJlKeLq_nVK5R]] obtained for the yeast 80s tutorial data from EMPIAR 10045. 
 
 -------------------
 
