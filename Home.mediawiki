@@ -1,4 +1,16 @@
-== ANNOUNCEMENT ==
+== ANNOUNCEMENTS ==
+
+2018-Nov-14
+
+I'm into the final stages of verifying the new update is working, including:
+
+* phase plate data
+* new option for ctf estimation adaption of ctffind4 including an automatic handedness check
+* more accurate 3D-CTF (Ewald sphere) correction
+* fixes for the newer options for ignoring select tilts and automatic generation of exposure statistics (no need for order file.)
+* a number of important bug fixes, including one that was reducing the quality of the anisotropic filtering. [[Here's the expected result | https://drive.google.com/open?id=10jK32bFq55PNn2tLtTtI-TdlEUxGvDiR]] obtained for the yeast 80s tutorial data from EMPIAR 10045. 
+
+-------------------
 
 I've uploaded the source code to the repo, which you are welcome to have a look at and tell me where I should have done things better ; )
 
