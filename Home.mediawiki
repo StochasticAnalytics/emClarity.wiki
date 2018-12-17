@@ -1,5 +1,10 @@
 == ANNOUNCEMENTS ==
 
+2018-Dec-16
+
+The new binary for [[emClarity_1.0.0 |https://drive.google.com/open?id=1dG8kGqsRQHKmxQ2kFuBX_ooqYX8EWrw0] is available, and follows the format you are used to, only now you unzip it rather than pulling it down from git
+
+
 2018-Nov-14
 
 I'm into the final stages of verifying the new update is working, including:
@@ -13,8 +18,6 @@ I'm into the final stages of verifying the new update is working, including:
 -------------------
 
 I've uploaded the source code to the repo, which you are welcome to have a look at and tell me where I should have done things better ; )
-
-The new binary for [[emClarity_1_0_0|https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc]] is available, and follows the format you are used to, only now you unzip it rather than pulling it down from git. Please switch to the parameter files as supplied in the docs/exampleParametersAndRunScript
 
 --> You may need to move or delete your mcr cache, usually found at "~/.mcrcache9.3/emClar0"
 
