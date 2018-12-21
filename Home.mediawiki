@@ -2,7 +2,7 @@
 
 2018-Dec-19
 
-The new binary for [[emClarity_1.1.1 |https://drive.google.com/open?id=1rOwGAnL28zsLiT5FL3FTOcPr7FGv4u8x]] is available, and follows the format you are used to, only now you unzip it rather than pulling it down from git
+The new binary for [[emClarity_1.1.2 |https://drive.google.com/open?id=1bGYy2uyCZ0VB4bEYhgksnGKZeYpAEFt6]] is available, and follows the format you are used to, only now you unzip it rather than pulling it down from git
 
 
 2018-Nov-14
