@@ -1,3 +1,5 @@
+The main work describing emClarity may be found at [[Nature Methods |https:  doi.org 10.1038 s41592 018 0167 z]]
+
 == ANNOUNCEMENTS ==
 
 2018-Dec-19
