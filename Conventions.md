@@ -87,7 +87,21 @@ tomoN-CZ
 
 ----------------------
 
-**b) convmap/tiltN_1_bin4.csv**
+**b) convmap/tiltN_tomoM_bin4.csv**
+
+**c) convmap/tiltN_tomoM_bin4.mod**
+
+You will need one of there for each reconstructed area.
+
+This is likely where your approach is breaking down. The coordinates in the CSV are stored relative to the full sampling rate, while the coordinates in the model file are stored at the binned sampling rate used in template matching. (recorded in the file name but also column 2 of the csv)
+
+If you have your edited csv, you'll need to first make a text file with the x/y/z coords of the subtomos you want to keep, and then generate a model file from that. The easiest might be (assuming a binnning of 4)
+
+>$  awk  '{print $11/4,$12/4,$13/4}'  your_cleaned_file.csv > cleaned_tmp.txt
+
+>$  point2model -circle 3 -sphere 2 -scat -thick 2 -color 80,191,255, -image ../cache/tiltN_tomoM_ali1_bin4.rec cleaned_tmp.txt your_cleaned_file.mod
+
+Note that you'll have to either replace or link to the "your_cleaned_file" to have the correct tiltN_tomoM_bin4" prefix.
 
 This is the csv file as defined above.
 
