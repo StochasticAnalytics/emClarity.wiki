@@ -50,12 +50,12 @@ This file stores the output from template matching. The euler angles are not use
     * particles set to -9999 are ignored as in PEET
 
 </p></details>
-<details><summary>projectName.mat</summary><p></p></details>
 
-<details><summary></summary><p></p></details>
+<details><summary>Files needed to generate a project</summary><p></p></details>
+
+    * Squirrel
 
 
 </p></details>
-<details><summary>projectName.mat</summary><p></p></details>
 
 <details><summary></summary><p></p></details>
