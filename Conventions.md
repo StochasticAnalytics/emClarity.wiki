@@ -51,32 +51,47 @@ This file stores the output from template matching. The euler angles are not use
 
 </p></details>
 
-<details><summary>Files needed to generate a project</summary><p>
-</p>
+<details>
+<summary>Files needed to generate a project</summary>
+<p>
+
 **a) recon/tiltN_recon.coords**
 
 This text file has the following lines (without the parentheticals) where the capitalized parameters are as defined for IMOD "tilt" that does the reconstruction. No blank lines.
+
 -----------------------------
+
 TiltName  (_string_, basename for the tilt series as you would enter for "ctf estimate"
+
 nSubRegions (_integer_, total number of tomograms in the tilt-series)
+
 tomo1-NX (_integer_, WIDTH of this tomogram)
+
 tomo1-NY1 (_integer_, SLICE float 1 -- starting Y)
+
 tomo1-NY2 (_integer_, SLICE float 2 -- ending Y)
+
 tomo1-NZ (_integer_, THICKNESS)
+
 tomo1-CX (_float_, SHIFT 1 -- (-1)*position of tomogram origin in X, i.e. shift needed to center the recon area in the output)
+
 tomo1-CZ (_float_, SHIFT 2 -- Z offset. Note this is already implicitly multiplied by -1 due to the rotated reference frame that IMOD uses to speed up reconstruction)
+
 tomo2-NX (_integer_)
-.
-.
-.
+
+*
+*
+*
+
 tomoN-CZ
+
 ----------------------
 
-b) convmap/tiltN_1_bin4.csv
+**b) convmap/tiltN_1_bin4.csv**
 
-This is the csv file as defined 
+This is the csv file as defined above.
 
-</details>
+</p></details>
 
 
 
