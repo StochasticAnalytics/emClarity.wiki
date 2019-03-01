@@ -17,6 +17,7 @@ Bug Fixes:
 
 Features:
 
+
 Switched the WGT calculation to internally work with half transforms, and other changes to get a speed up of ~ a factor of 4. The full transform is still used prior to emClarity_2.0
 
 
