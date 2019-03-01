@@ -11,6 +11,8 @@
  [[FAQs|FAQs]]
 
  [[known issues | KnownIssues]]
+
+ [[change log | Change Log]]
 ## How to: procedural
 
  [[tutorials|Tutorial videos]]
