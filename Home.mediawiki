@@ -6,6 +6,9 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 The new binary for [[emClarity_1.1.7 | https://drive.google.com/open?id=1cjv7E6NUt84082R76qdVIWIW93L34Dlv]] is available.
 
+* new bugs! I realized the fix for the Hagen scheme was based on looking at the newer "grouped" Dose-symmetric script, which does have even increments on each side of zero. The previous implementation was actually correct for the original published dose symmetric script, which goes 0, +, -, -, +, ....+,-,-,+
+** This shouldn't be a big deal, so I'll leave it for now and add an option in the next version to specify grouped or original.
+
 Bug Fixes:
 
 * Astigmatism was measured but not recorded or used. 
