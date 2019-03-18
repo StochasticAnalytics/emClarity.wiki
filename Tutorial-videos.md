@@ -6,6 +6,11 @@ _you may need to increase your streaming resolution on YouTube to <u>720p or 108
 
 * [[ Tutorial_vs_1.1.0   | https://github.com/bHimes/emClarity/blob/master/docs/emClarity_tutorial_v-1.1.pdf ]]
 
+## Other notes
+
+* Phase plate data  [[ ]]
+
+
 ## Videos 
 
 * [[Overview on info related to emClarity (4:30) | https://www.youtube.com/watch?v=hpYcwvGIGts/ ]]
