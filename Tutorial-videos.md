@@ -8,7 +8,16 @@ _you may need to increase your streaming resolution on YouTube to <u>720p or 108
 
 ## Other notes
 
-* Phase plate data  [[ ]]
+<details><summary>Phase plate data/summary><p>
+Data collected using a phase plate have only limited support in emClarity:
+    * It is assumed that you moved to a new area for each tomogram
+    * It is assumed that you have calculated the expected phase plate shift evolution over your data collection. E.g. for [TODO link ribo paper] the phase shift is predicted to start around 0.35*pi and end around 0.55*pi. 
+
+    * Set PHASE_PLATE_SHIFT=[0.35,0.55]
+    * Set your defocus estimate and search range closely. I am not sure if overfocus conditions will be properly fit.
+
+
+</p></details>]
 
 
 ## Videos 
