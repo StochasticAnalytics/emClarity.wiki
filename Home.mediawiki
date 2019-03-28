@@ -12,28 +12,6 @@ The binary for [[emClarity_1.1.9 | https://drive.google.com/open?id=1zaelHzPBQwS
 * A number of small low-level bug fixes.
 * This will be the last update before vs. 1.2.0 which will run ~ 2x as fast as current versions!
 
-2019-Mar-1
-
-The new binary for [[emClarity_1.1.7 | https://drive.google.com/open?id=1cjv7E6NUt84082R76qdVIWIW93L34Dlv]] is available.
-
-* new bugs! I realized the fix for the Hagen scheme was based on looking at the newer "grouped" Dose-symmetric script, which does have even increments on each side of zero. The previous implementation was actually correct for the original published dose symmetric script, which goes 0, +, -, -, +, ....+,-,-,+
-** This shouldn't be a big deal, so I'll leave it for now and add an option in the next version to specify grouped or original.
-
-Bug Fixes:
-
-* Astigmatism was measured but not recorded or used. 
-* Hagen scheme was setting up the exposure offset by one. (Zero is not included in either branch now)
-* Exposure filter corrected to work with non-square images
-* Bug since 1.1.0 in interpolation when symmetry is applied, resulting in NaNs for extrapolated values. Fixed to zero.
-* Set remove neighbors to save a new model when run with a project already initialized. This is only for viewing, editing it will not do anything yet. This is as opposed to running prior to initializing the project (passing the unbinned pixel size in angstroms rather than a parameter file.)
-* Minor changes in anticipation of switching to MCR 2018b ... str2double returns a NaN rather than an error, which buggered up a few logical checks.
-
-Features:
-
-
-Switched the WGT calculation to internally work with half transforms, and other changes to get a speed up of ~ a factor of 4. The full transform is still used prior to emClarity_2.0
-
-
 
 
 Brief notes on previous releases can be found in the [[ change log | Change Log ]]
