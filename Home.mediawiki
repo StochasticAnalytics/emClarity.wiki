@@ -2,9 +2,13 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
+2019-Apr-1
+
+No April fools here - a patch for latest update is here [[emClarity_1.1.9.2 | https://drive.google.com/open?id=1G8uHvU2pBIWCeEWA1fduRWvTZsX8GBe0]]
+
 2019-Mar-27
 
-The binary for [[emClarity_1.1.9 | https://drive.google.com/open?id=1zaelHzPBQwS8rg07vEocVSuxdf20RP81 ]] is available.
+The binary for emClarity_1.1.9 is available.
 
 * Switch to new mcr '''2019a''' in particular to make running on RTX cards more reliable.
 * Fix on the Hagen scheme to allow for "grouped" by default, and the original scheme by specifying a negative doseSymmetricIncrement.
