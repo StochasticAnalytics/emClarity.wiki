@@ -8,8 +8,21 @@ Uploaded [[ emClarity 1.2.0 | https://drive.google.com/open?id=1NYFyBaw_wV8ShGk3
 
 The main feature of this release is improved visual interpretation (by eye) of tomograms, I have implemented my take on the deconvolution filter describted by Dimitry Tegunov in his preprint on [[ Warp | https://www.biorxiv.org/content/10.1101/338558v1 ]]
 
+To reconstruct the full area for picking regions of interest you can run:
 
+>$ emClarity ctf 3d paramN.m tiltN 4
 
+The output will be cache/tiltN_binN_filtered.rec, which you'll need to move to your bin10 folder and edit this or your recScript2.sh to use the proper binning. (Getting rid of these scripts is a high priority, and will happen in the GUI!)
+
+Alternatively, if you just want to visualize all your tomograms at some stage of aligment
+
+set 
+phakePhasePlate=1
+in your paramN.m
+
+>$ emClarity ctf 3d paramN.m
+
+the output will be tomograms at whatever your aliSamplingRate is.
 
 
 Brief notes on previous releases can be found in the [[ change log | Change Log ]]
