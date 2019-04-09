@@ -1,3 +1,16 @@
+2019-Apr-1
+
+No April fools here - a patch for latest update is here [[emClarity_1.1.9.2 | https://drive.google.com/open?id=1G8uHvU2pBIWCeEWA1fduRWvTZsX8GBe0]]
+
+2019-Mar-27
+
+The binary for emClarity_1.1.9 is available.
+
+* Switch to new mcr '''2019a''' in particular to make running on RTX cards more reliable.
+* Fix on the Hagen scheme to allow for "grouped" by default, and the original scheme by specifying a negative doseSymmetricIncrement.
+* Fix a bug that introduced in 1.1.7 that should only affect higher resolution projects. The dose weighting is applied correctly to the projection images prior to reconstruction (most important) however the tilt angles were inverted in the 3D sampling function. This will make a very small difference with dose-symmetric data, but is fixed in any case.
+* A number of small low-level bug fixes.
+* This will be the last update before vs. 1.2.0 which will run ~ 2x as fast as current versions!
 2019-Mar-1
 
 The new binary for [[emClarity_1.1.7 | https://drive.google.com/open?id=1cjv7E6NUt84082R76qdVIWIW93L34Dlv]] is available.
