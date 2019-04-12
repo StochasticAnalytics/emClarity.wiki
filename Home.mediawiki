@@ -2,6 +2,14 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
+2019-Apr-12
+
+Uploaded [[ emClarity 1.2.1 | https://drive.google.com/open?id=14M7cB_BTaP8vmWt9HPQmFdPE90EWE-U6 ]] 
+
+This has some minor fixes for ctf estimate which won't affect everyone, but if you get an error just after the astigmatism fit, this fix is for you.
+
+Also caught a minor bug when specifying the "original" dose symmetric scheme.
+
 2019-Apr-9
 
 Uploaded [[ emClarity 1.2.0 | https://drive.google.com/open?id=1NYFyBaw_wV8ShGk3ePETq3uthd2PhEUW ]] I'm not quite ready to release the version with the speed improvements as I'm still debugging and focusing on maintaining a more stable release model.
