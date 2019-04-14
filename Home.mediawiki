@@ -2,6 +2,13 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
+2019-Apr-15
+
+Uploaded [[ emClarity 1.2.2 | https://drive.google.com/open?id=1ynyvdswFxSN6ha-UarRh80iGQPvc-wgw ]]
+
+Further fixes to the auto tilt order generation for the case where some views are to be ignored. T.F. pointed out that the xforms were not being properly modified. This commit addresses this issue. Any local transforms will still be wrong though and I should probably include line to automatically mv any tiltN.local to tiltN.local~ so they aren't used.
+
+
 2019-Apr-12
 
 Uploaded [[ emClarity 1.2.1 | https://drive.google.com/open?id=14M7cB_BTaP8vmWt9HPQmFdPE90EWE-U6 ]] 
