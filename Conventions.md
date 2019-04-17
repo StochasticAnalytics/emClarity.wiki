@@ -109,6 +109,26 @@ This is the csv file as defined above.
 
 
 
+<details>
+<summary>Notes for working with filaments</summary>
+
+There are a few special considerations when working with filamentous (helical/ish) particles.
+
+1) The filament axis should coincide with the Z-axis. This is important so that all of the search ranges are reasonable.
+
+2) When specifying your search angles, you need an additional fifth argument (1 is fine) to tell emClarity you have a helical particle. So [Out-of-plane range, Out-of-plane inc, In-plane range, In-plane inc]
+
+For the purpose of alignment, it is assumed that your filament lies mostly in the X/Y plane, and so the reference is pre-rotated by 90 degrees. So your out of plane search should probably be limited to +/- 15 degrees. 
+
+In-plane in this case then means around the filament axis.
+
+So for template matching, specifying [15,5,180,10,1] will rotate your reference by 90 about X, into the plane, and then search +/- 15* around X from there, searching around the filament axis in 10* steps. Prior to rotating in the plane, the reference is also stepped through a rotation about the Z-axis, such that the full range about the microscope Z-axis is also searched.
+
+For sub-tomogram alignment, the idea is the same, but internally YZY euler angles are used rather than ZXZ.
+
+
+<p>
 </p></details>
+
 
 <details><summary></summary><p></p></details>
