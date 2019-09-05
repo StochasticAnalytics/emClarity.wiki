@@ -16,11 +16,19 @@ Linux OS
 CUDA vs 7.5 or greater. 
 For cards with Pascal architecture (Titan Xp, P100) CUDA vs 8.0 or greater is needed to take full advantage.
 
+=== linked dynamically (all users) ===
 imod
 
 chimera
 
 matlab MCR
+
+=== linked statically (only if you comiple emClarity) ===
+To compile emClarity you should also have two files that are used for auto tilt alignment (experimental) and per-Tilt CTF estimation (stable).
+
+These should be placed in emClarity/mexFiles/compiled
+
+[[ Download here | https://drive.google.com/open?id=1UuzRiRYEqj-P3-_GferVLzHA7tiEX3l_ ]]
 
 = Other =
 
