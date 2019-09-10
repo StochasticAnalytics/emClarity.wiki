@@ -4,7 +4,7 @@ _you may need to increase your streaming resolution on YouTube to <u>720p or 108
 
 ## Docs 
 
-* [[ Tutorial_vs_1.1.0   | https://github.com/bHimes/emClarity/blob/master/docs/emClarity_tutorial_v-1.1.pdf ]]
+* [[ Tutorial_vs_1.1.7   | https://github.com/bHimes/emClarity/blob/master/docs/emClarity_tutorial_v-1.1.7.pdf ]]
 
 ## Other notes
 
