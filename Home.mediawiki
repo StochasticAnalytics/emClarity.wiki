@@ -2,6 +2,16 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
+2020-April-8
+
+[[ LTS 1.5.0.x | https://drive.google.com/open?id=1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4 ]] is available for testing. I would expect somewhat frequent updates over the next couple of weeks as you all find bugs. 
+
+Many fixes from versions 1.2 - 1.4.X. Also exposed a few "hidden" features. Details to come. New tutorial which is in progress, but nearing completion in the docs/ 
+
+Also please note the run script (emClarity_1_5_0_X_v19a) should be updated as it fixes a problem with collision of parallel workers that matlab creates.
+
+
+
 2019-July-11
 
 Uploaded [[ emClarity 1.4.3 | https://drive.google.com/open?id=1eizgbX4-MZPVMNcXTGtNnqmXJtC2yy-C ]]
