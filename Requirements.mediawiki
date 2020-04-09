@@ -24,9 +24,9 @@ chimera
 matlab MCR
 
 === linked statically (only if you comiple emClarity) ===
-To compile emClarity you should also have two files that are used for auto tilt alignment (experimental) and per-Tilt CTF estimation (stable).
+To compile emClarity you also need a binary of ctffind4 for the and per-Tilt CTF estimation. You can link your own, but I advise you use the version linked below. If linking, it should be named as follows:
 
-These should be placed in emClarity/mexFiles/compiled
+emC_ctfFind should be placed in emClarity/mexFiles/compiled
 
 [[ Download here | https://drive.google.com/open?id=1UuzRiRYEqj-P3-_GferVLzHA7tiEX3l_ ]]
 
