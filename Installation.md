@@ -17,12 +17,12 @@
 
 ### Description 
 
-To make distribution of precompiled versions of emClarity easier, I've started to share them via google drive. The format of the binary and the run script are the same as before, with the exception that what was previously called "emClarity_2017b" is now "emClarity_1_0_0" or whichever version number we are on. This are in a zipped folder, in the bin directory, alongside all the same same tutorial, suggested parameters, and useful scripts in the docs folder. The source code is also included, but if you want to work on it, use the git repo.
+To make distribution of precompiled versions of emClarity easier, they are shared via google drive. The naming format of the binary and the run script are emClarity_1_X_X and emClarity_1_X_X_v19a. The latter specifies the required version of the MATLAB compiler runtim. This are in a zipped folder, in the bin directory, alongside all the same same tutorial, suggested parameters, and useful scripts in the docs folder. The source code is no longer included, but if you want to work on it, use the git repo.
 
 ### Download links
 Current stable version: [[ emClarity_1_0_0| https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc]]
 
-Working alpha version: [[emClarity_1_0_X | https://drive.google.com/open?id=1vTr7Qtwi7BOa6eD870xoQ0mgpIru8-Mn]]
+Working beta version: [[emClarity_1_5_X_X | https://drive.google.com/open?id=1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4]]
 
 ## Compiling from source 
 
@@ -34,7 +34,7 @@ Edit the compilation script, a sort of "make" if you will. The following can be 
 
 1) set the suffix for the binary     | binaryOutName="1_0_0" --> binaryOutName="myCustomEMC"
 
-2) set the suffix for the run script | scriptOutName=17b --> scriptOutName="myEMC"
+2) set the suffix for the run script | scriptOutName=19a --> scriptOutName="myEMC"
 
 You'll see the command called requires that matlab be on your path (and licensed obviously.)
 
@@ -61,7 +61,7 @@ After following the instructions provided by the Mathworks, you may test your in
 
 The tomography community owes a large debt to the guys & gals over at UC boulder. We use a number of their programs, in particular for reconstruction of tomograms using local alignments and also for 3d visualization and editing of template matching results.
 
-Imod just had a major new release, and I have not tested against this. Please install a local version of v 4.8.43 with CUDA for your appropriate system from [http://bio3d.colorado.edu/ftp/latestIMOD/ here]
+Imod just had a major new release, and I have not tested against this. Please install a local version of v 4.10.18 with CUDA for your appropriate system from [http://bio3d.colorado.edu/ftp/latestIMOD/ here]
 
 ### Chimera
 
