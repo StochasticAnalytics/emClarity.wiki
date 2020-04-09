@@ -24,7 +24,7 @@ chimera
 matlab MCR
 
 === linked statically (only if you comiple emClarity) ===
-To compile emClarity you also need a binary of ctffind4 for the and per-Tilt CTF estimation. You can link your own, but I advise you use the version linked below. If linking, it should be named as follows:
+To compile emClarity you also need a binary of [[ctffind4 | https://grigoriefflab.umassmed.edu/ctf_estimation_ctffind_ctftilt ]] for the and per-Tilt CTF estimation. You can link your own, but I advise you use the version linked below. If linking, it should be named as follows:
 
 emC_ctfFind should be placed in emClarity/mexFiles/compiled
 
