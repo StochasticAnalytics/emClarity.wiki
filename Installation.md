@@ -46,10 +46,7 @@ You'll see the command called requires that matlab be on your path (and licensed
 
 The Mathworks(r) software is closed source, however, the do provide the Matlab Compiler Runtime.
 
-Only MCR_2019a with CUDA8 or newer is supported. 
-
-For CUDA > 8.0
-[https://ssd.mathworks.com/supportfiles/downloads/R2019a/Release/8/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2019a_Update_8_glnxa64.zip] is required.
+Only [[ MCR_2019a | https://ssd.mathworks.com/supportfiles/downloads/R2019a/Release/8/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2019a_Update_8_glnxa64.zip ]] with CUDA 10 or newer is supported. 
 
 ### Checking the install 
 
