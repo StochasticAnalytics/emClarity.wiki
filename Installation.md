@@ -62,4 +62,4 @@ Imod just had a major new release, and I have not tested against this. Please in
 
 ### Chimera
 
-Not strictly essential, but recommended. This is used to perform a local alignment of the eve/odd half-sets prior to FSC calculation when the Fsc_withChimera flag is enabled in the parameter file. Other than this, I just use it for visualization. Tested agains version 11.1.2 from [https://www.cgl.ucsf.edu/chimera/download.html here]
+Not strictly essential, but recommended. This is used to perform a local alignment of the eve/odd half-sets prior to FSC calculation when the Fsc_withChimera flag is enabled in the parameter file. Other than this, I just use it for visualization. Tested agains version [[11.1.2|https://www.cgl.ucsf.edu/chimera/download.html]]
