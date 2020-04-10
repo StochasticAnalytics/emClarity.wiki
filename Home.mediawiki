@@ -2,9 +2,41 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
+2020-Arpil-10
+
+[[ LTS 1.5.0.4 | https://drive.google.com/open?id=1KAw6me-0A_NZfDWVSLdpQ22swpoPvGwy ]] is up this morning, including the autoAlign function which will align your tilt-series and also find any gold beads. 
+
+run as
+
+$ emClarity autoAlign param0.m tilt1.st tilt1.rawtlt estimatedTiltAxis 
+* The file extensions on the tilt-series and tilt angles are not fixed
+* Estimated tilt-axis is in degrees as in IMOD
+* This will create the "fixedStacks" directory for you, including all files needed for emClarity to run, and a list of the basenames for each tilt-series to use in early preprocessing.
+
+It seems to work pretty well. There are three optional parameters (for now, could expose more) for you to experiment with.
+
+autoAli_max_resolution
+* default is currently 18 Angstrom. 
+** I would suggest trying lower resolution first if you are having trouble.
+autoAli_max_sampling_rate
+* default is currently 3 angpix. 
+** Using a finer sampling rate can be very slow, and seems to add little benefit.
+autoAli_patch_size_factor
+* default is currently 4.
+** This could be the most important. In the first four iterations, the patch size is = NX / iIter. So for iIter=1 there is only 1 patch, e.g. coarse alignment. After the fourth iteration the patch size is = NX / (iIter * autoAli_patch_size_factor) so a larger value for this parameter will result in smaller patches and therefore more points in the local alignment. This increases runtime and also can be wildly inaccurate on some data sets if set too large.
+
+This function currently just uses the cpu as it is automating underlying IMOD functions. They seem to use up to 6 threads per process, which could probably be controlled more specifically using environmental variables. It would be great if someone could let me know about this. 
+
+I've been running 8-10 tilt-series in parallel.
+
+TODO - control threading. 
+TODO - enable use of fastScratchDisk, or even better tmpfs or shm as there is a decent amount of disk i/o
+
+
+
 2020-April-8
 
-[[ LTS 1.5.0.x | https://drive.google.com/open?id=1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4 ]] is available for testing. I would expect somewhat frequent updates over the next couple of weeks as you all find bugs. 
+[[ LTS 1.5.0.x | https://drive.google.com/open?id=1KAw6me-0A_NZfDWVSLdpQ22swpoPvGwy ]] is available for testing. I would expect somewhat frequent updates over the next couple of weeks as you all find bugs. 
 
 Many fixes from versions 1.2 - 1.4.X. Also exposed a few "hidden" features. Details to come. New tutorial which is in progress, but nearing completion in the docs/ 
 
