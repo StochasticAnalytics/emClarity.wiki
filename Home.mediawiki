@@ -15,6 +15,7 @@ $ emClarity autoAlign param0.m tilt1.st tilt1.rawtlt estimatedTiltAxis
 
 It seems to work pretty well. There are three optional parameters (for now, could expose more) for you to experiment with.
 
+
 autoAli_max_resolution
 * default is currently 18 Angstrom. 
 ** I would suggest trying lower resolution first if you are having trouble.
