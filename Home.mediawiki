@@ -15,14 +15,13 @@ $ emClarity autoAlign param0.m tilt1.st tilt1.rawtlt estimatedTiltAxis
 
 It seems to work pretty well. There are three optional parameters (for now, could expose more) for you to experiment with.
 
-
-autoAli_max_resolution
+'''autoAli_max_resolution'''
 * default is currently 18 Angstrom. 
 ** I would suggest trying lower resolution first if you are having trouble.
-autoAli_max_sampling_rate
+'''autoAli_max_sampling_rate'''
 * default is currently 3 angpix. 
 ** Using a finer sampling rate can be very slow, and seems to add little benefit.
-autoAli_patch_size_factor
+'''autoAli_patch_size_factor'''
 * default is currently 4.
 ** This could be the most important. In the first four iterations, the patch size is = NX / iIter. So for iIter=1 there is only 1 patch, e.g. coarse alignment. After the fourth iteration the patch size is = NX / (iIter * autoAli_patch_size_factor) so a larger value for this parameter will result in smaller patches and therefore more points in the local alignment. This increases runtime and also can be wildly inaccurate on some data sets if set too large.
 
