@@ -26,9 +26,11 @@ matlab MCR
 === linked statically (only if you comiple emClarity) ===
 To compile emClarity you also need a binary of [[ctffind4 | https://grigoriefflab.umassmed.edu/ctf_estimation_ctffind_ctftilt ]] for the and per-Tilt CTF estimation. You can link your own, but I advise you use the version linked below. If linking, it should be named as follows:
 
-emC_ctfFind should be placed in emClarity/mexFiles/compiled
+Please download the following folder and eit the line in your mComiple.sh to point to this location
 
-[[ Download here | https://drive.google.com/open?id=1UuzRiRYEqj-P3-_GferVLzHA7tiEX3l_ ]]
+<code>export emC_DEPS="/groups/grigorieff/home/himesb/work/emC_dependencies"</code>
+
+[[ emC_dependences | https://drive.google.com/open?id=1c4HwbpiFHdubBH8uYAVlbuZFCVOO_bXk  ]]
 
 = Other =
 
