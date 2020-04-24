@@ -36,6 +36,8 @@ Edit the compilation script, a sort of "make" if you will. The following can be 
 
 2) set the suffix for the run script | scriptOutName=19a --> scriptOutName="myEMC"
 
+3) set the path to the binary dependencies that emClarity requires for per-tilt ctf estimation, and in the future all IMOD based operations. (
+
 You'll see the command called requires that matlab be on your path (and licensed obviously.)
 
 `>$ ./mCompile.sh emClarity.m`
