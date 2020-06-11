@@ -2,7 +2,134 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
-2020-Arpil-10
+2020-June-10
+
+[[ LTS 1.5.1.0 | https://drive.google.com/file/d/1ddN6IiC3MBg8BvpnrgVX3ZBcwuypTAz7/view?usp=sharing ]] 
+
+Several functions now are enabled that use code I've been working on directly in CUDA. To prevent headaches for users, select CUDA libraries are now distributed with emClarity. You will notice when you unpack the zip, you will now have a set  up like:
+  emClarity_1.5.1.0/
+    docs/
+    lib/
+      libcufft.so.10
+      libcublasLt.so.10
+    bin/
+      deps/
+        IMOD and cisTEM dependencies
+
+  NOTE: This increases the binary size from ~ 70 --> 250 mb, but it means that you don't have to update or install the cuda-toolkit to any specific version. I hope this is a reasonable tradeoff : )
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+
+emClarity now requires IMOD >= 4.10.43
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Auto masking (shape mask) can now be modified via your parameter file.
+
+  Turning the mask on/off uses a boolean (1/0(
+    * flgFscShapeMask=1
+  The lowpass filter used to initially select regions to dilate can be changed.
+  Lowering the resolution will tend to help when density outside your particle is being retained in the mask.
+    * shape_mask_lowpass=18
+  The number of standard deviations above the mean that "high intensity" voxels 
+  are selected from the lowpass filtered map also affects the regions initially included.
+    * shape_mask_threshold=2.4
+  Finally, to test the effect of the mask, this boolean can be set to true.
+  Running:
+  >$ emClarity fsc paramN.m N RawAlignment with this paramter will result in 
+  creation of the mask, saved in your project/FSC folder 
+    * shape_mask_test=0
+
+The 3d sampling function (elsewhere called a 3d CTF) is now calculated on the fly using
+new code written in cuda. This is now enabled by default, but may still be disabled by setting:
+  
+  * use_v2_SF3D=0
+
+emClarity autoalign functionality has been extended to include additional options and refinement on the gold beads after iterative patch tracking 
+  Default values and a brief description:
+
+  Lowpass filter used in alignment. (Note a median filter is applied in the preporcessing step as well. This is only  used for tilt series alignment.)
+    * autoAli_max_resolution=18
+  Maximum pixel size used for alignment in ang/pix. If you have a pixel size of 2.0, then your max binning = 5 (with default below)
+    * autoAli_min_sampling_rate=10
+  Minimum pixel size used for alignment in ang/pix. If you have a pixel size of 2.0, then your minimum binning = 2 (with default below)
+    * autoAli_max_sampling_rate=3
+  Making this larger will result in more patches, and more local areas in later iterations, but may also decrease accuracy.
+    * autoAli_patch_size_factor=4
+  When more than ~7 gold beads are present, turning this on can substantially  improve the aut alignment
+    * autoAli_refine_on_beads=0
+  The number of initial patch tracking iterations where in-plane rotations are not fit. This can help for series that are very jump or poorly tracked in the scope.
+    * autoAli_n_iters_no_rotation=3
+  Influences the number of patches
+    * autoAli_patch_overlap=0.5
+  Each binning will be run for this many iterations.
+   * autoAli_iterations_per_bin=3
+  Max shift for the alignment, equal to autoAli_max_shift_in_pixels / ( nIteration^autoAli_max_shift_factor) +1
+    * autoAli_max_shift_in_pixels=10
+    * autoAli_max_shift_factor=1
+
+Symmetry is now extended beyond CX to include I/I2, O, and DX. Only CX and O have been confirmed. The old default will be used unless you add the new parameter to your param
+  
+  * symmetry=C3
+  * symmetry=O
+  * symmetry=I2
+      etc etc
+
+Improvements to the interpolation to reduce memory usage an increase speed.
+
+New parameter to reduce large shifts in Z after running tomoCPR:
+
+  By default it is still off. Use this if you see X shifts (5th column in your mapBack/project_...tltxf) that
+  look like -5 -4 -3 -2 -1 0 1 2 3 4 5
+
+  * eucentric_fit=0
+  * eucentric_minTilt=15 # Lower tilts are less useful in the fitting of the eucentric_fit. Does not affect application.
+
+Bead model is now updated after tomoCPR so later iterations still erase properly.
+
+Subtomogram alignment now defaults to the v2 program. The main difference is the use of the new faster inerpolation. This can lead to significant speedups, especially for symmetric particles. 
+
+  NOTE: There is some problem resulting in memory problems that is evident by "core.***" files being dumped out. This doesn't seem to affect the alignment, and only happens in the compiled version, but not when run from interactive matlab, so I haven't been able to track it down.
+
+emClarity avg now uses the new interpolator classification
+
+emClarity check now prints out substantially more user/installation/computer related information by calling BH_checkInstall.sh prior to BH_checkInstall.m
+
+All parallel pool objects (and their mutex locks) are now written to the temporary EMC_CACHE_DIR which helps to avoid collisions when running many jobs on the cluster at once. This is especiially useful for the following two functions which can now be run in finer grain.
+
+  ALIGNRAW
+
+  rather than 
+    * emClarity alignRaw paramN.m N
+  you may now run
+    * for i in $(seq 1 M) ; do emClarity alignRaw paramN.n [N,i,M] ; done
+    * emClarity alignRaw paramN.m N
+    WHERE:
+      N = Cycle number
+      M = the number of total jobs to split into. (should not be > number of tomograms)
+      i = index from 1 --> M
+    NOTE:
+      * This still needs to be scripted. You can run each as a job on your cluster or send to the background on local machines. 
+      * The loop above is an illustration, but would actually be in serial not parallel, and would be slower.
+      * You will also need to have the number of GPUS adjusted. I've been keeping two params.     
+        1) paramN.m ( used for average, ctf 3d etc.)
+        2) paramN_split.m ( nGPUs nCpuCores adjusted for the split run.)
+    NOTE:
+      * You must run the "regular" command when all the split commands are done, which will read the alignments from your project/alignResume/cyc....txt files and update the database.
+
+  
+    TOMOCPR
+
+  rather than
+    * emClarity tomoCPR paramN.n N
+  you may now run
+    * for i in $(seq 1 M) ; do emClarity tomoCPR paramN.n [N,i,M] ; done
+    * emClarity tomoCPR paramN.m [N,0,0]
+
+  NOTE: 
+    Similar logic as alignRaw. The syntax is a little different in the "cleanup run" 
+
+2020-April-10
 
 [[ LTS 1.5.0.4 | https://drive.google.com/open?id=1KAw6me-0A_NZfDWVSLdpQ22swpoPvGwy ]] is up this morning, including the autoAlign function which will align your tilt-series and also find any gold beads. 
 
