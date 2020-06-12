@@ -35,10 +35,11 @@ Auto masking (shape mask) can now be modified via your parameter file.
   are selected from the lowpass filtered map also affects the regions initially included.
     * shape_mask_threshold=2.4
   Finally, to test the effect of the mask, this boolean can be set to true.
+    * shape_mask_test=0
   Running:
   >$ emClarity fsc paramN.m N RawAlignment with this paramter will result in 
   creation of the mask, saved in your project/FSC folder 
-    * shape_mask_test=0
+    
 
 The 3d sampling function (elsewhere called a 3d CTF) is now calculated on the fly using
 new code written in cuda. This is now enabled by default, but may still be disabled by setting:
