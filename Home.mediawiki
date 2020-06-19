@@ -26,19 +26,19 @@ emClarity now requires IMOD >= 4.10.43
 
 Auto masking (shape mask) can now be modified via your parameter file.
 
-  Turning the mask on/off uses a boolean (1/0)
-    * flgFscShapeMask=1
-  The lowpass filter used to initially select regions to dilate can be changed.
-  Lowering the resolution will tend to help when density outside your particle is being retained in the mask.
-    * shape_mask_lowpass=18
-  The number of standard deviations above the mean that "high intensity" voxels 
-  are selected from the lowpass filtered map also affects the regions initially included.
-    * shape_mask_threshold=2.4
-  Finally, to test the effect of the mask, this boolean can be set to true.
-    * shape_mask_test=0
-  Running:
-  >$ emClarity fsc paramN.m N RawAlignment with this paramter will result in 
-  creation of the mask, saved in your project/FSC folder 
+Turning the mask on/off uses a boolean (1/0)
+  * flgFscShapeMask=1
+The lowpass filter used to initially select regions to dilate can be changed.
+Lowering the resolution will tend to help when density outside your particle is being retained in the mask.
+   * shape_mask_lowpass=18
+The number of standard deviations above the mean that "high intensity" voxels 
+are selected from the lowpass filtered map also affects the regions initially included.
+  * shape_mask_threshold=2.4
+Finally, to test the effect of the mask, this boolean can be set to true.
+  * shape_mask_test=0
+Running:
+>$ emClarity fsc paramN.m N RawAlignment with this paramter will result in 
+creation of the mask, saved in your project/FSC folder 
     
 
 The 3d sampling function (elsewhere called a 3d CTF) is now calculated on the fly using
