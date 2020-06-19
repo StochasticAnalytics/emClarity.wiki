@@ -26,7 +26,7 @@ emClarity now requires IMOD >= 4.10.43
 
 Auto masking (shape mask) can now be modified via your parameter file.
 
-  Turning the mask on/off uses a boolean (1/0(
+  Turning the mask on/off uses a boolean (1/0)
     * flgFscShapeMask=1
   The lowpass filter used to initially select regions to dilate can be changed.
   Lowering the resolution will tend to help when density outside your particle is being retained in the mask.
