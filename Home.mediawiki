@@ -2,6 +2,26 @@ The main work describing emClarity may be found at [[Nature Methods |https://doi
 
 == ANNOUNCEMENTS ==
 
+2021-January-25
+
+Working beta version: [[LTS 1.5.2.0 | https://drive.google.com/file/d/1O3izOZuqc_TlneWi0gyi2VqLqMcGWOzV/view?usp=sharing]]
+
+* See previous for minimum IMOD install, but you should prob use >= 4.11.0
+
+* recommend CTF corrected template matching (emClarity v2 templateSearch paramT.m tomo N ref sym gpuIDX CTF)
+    ** Note the CTF at the end, if omitted the contrast will be inverted and your search will fail
+    ** Note the sym in the above call is now (C1, C3, I, etc.) as symmetry=C3 in the parameter file
+    ** use_new_grid_search is enabled by default, so the search is constrained by symmetry automatically (i.e. for C3 180,10 will search 120,10)
+    ** emClarity ctf 3d paramT.m templateSearch, is used to create the tomograms for this process
+    ** The same command, but with phakePhasePlate=1 set will now produce the same size tomo as specified for templateSearch, but with a _filtered.rec suffix. This way you can more easily edit your template matching results. 
+    ** Resolution will be limited to the lower of (Nyquist, lowResCut) where lowResCut defaults to 28 if not specified in the param file.
+
+* switched from Matlab 19a to 20b. See the MCR on the install page for instructions if needed
+
+* if you haven't updated in a while, please check out the last few pages on the announcements below. 
+
+Good luck!
+
 2020-June-10
 
 [[ LTS 1.5.1.0 | https://drive.google.com/file/d/1ddN6IiC3MBg8BvpnrgVX3ZBcwuypTAz7/view?usp=sharing ]] 
