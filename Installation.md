@@ -22,7 +22,7 @@ To make distribution of precompiled versions of emClarity easier, they are share
 ### Download links
 Current stable version: [[ emClarity_1_0_0| https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc]]
 
-Working beta version: [[emClarity_1_5_X_X | https://drive.google.com/open?id=1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4]]
+Working beta version: [[emClarity_1_5_2_0 | https://drive.google.com/file/d/1O3izOZuqc_TlneWi0gyi2VqLqMcGWOzV/view?usp=sharing]]
 
 ## Compiling from source 
 
