@@ -48,7 +48,16 @@ You'll see the command called requires that matlab be on your path (and licensed
 
 The Mathworks(r) software is closed source, however, the do provide the Matlab Compiler Runtime.
 
-Only [[ MCR_2019a | https://ssd.mathworks.com/supportfiles/downloads/R2019a/Release/8/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2019a_Update_8_glnxa64.zip ]] with CUDA 10 or newer is supported. 
+Only [[ MCR_2020b | https://ssd.mathworks.com/supportfiles/downloads/R2020b/Release/3/deployment_files/installer/complete/glnxa64/MATLAB_Runtime_R2020b_Update_3_glnxa64.zip ]] with CUDA 10 or newer is supported. 
+
+Matlab unpacks sloppy, so I tend to do the following
+
+    **  mkdir ${HOME}/matlab_install && cd ${HOME}/matlab_install
+    **  unzip /path/to/download/MATLAB_Runtime_R2020b_Update_3_glnxa64.zip
+    **  mkdir /path/to/local/install/matlab-2020b
+    **  ./install --mode silent --agreeToLicense yes --destinationFolder /path/to/local/install/matlab-2020b
+
+**NOTE** that you add the suggested LD_LIBRARY_PATH variables directly to your emClarity_1_2_0_20b run script
 
 ### Checking the install 
 
