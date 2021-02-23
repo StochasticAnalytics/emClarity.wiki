@@ -2,7 +2,7 @@ The '''PRIMARY PAPER''' describing emClarity may be found at [[Nature Methods |h
 
 The source code for the '''TUTORIAL''' included in your "docs" folder may be found at [[ Thomas Frosio's github | https://github.com/ffyr2w/emClarity-tutorial ]]
 
-A '''PROTOCOL''' including trouble shooting from the Zhang lab using [[ vs 1.5.0.2 | https://drive.google.com/file/d/1KAw6me-0A_NZfDWVSLdpQ22swpoPvGwy/view?usp=sharing ]] is submitted for review. 
+A '''PROTOCOL''' including trouble shooting from the Zhang lab using [[ vs 1.5.0.2 | https://drive.google.com/file/d/1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4/view?usp=sharing ]] is submitted for review. 
 * The strategies there will apply to newer versions, so aside for the purpose of replication, I recommend the most current version.
 
 == ANNOUNCEMENTS ==
