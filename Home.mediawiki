@@ -3,23 +3,48 @@ The '''PRIMARY PAPER''' describing emClarity may be found at [[Nature Methods |h
 The source code for the '''TUTORIAL''' included in your "docs" folder may be found at [[ Thomas Frosio's github | https://github.com/ffyr2w/emClarity-tutorial ]]
 
 A '''PROTOCOL''' including trouble shooting from the Zhang lab using [[ vs 1.5.0.2 | https://drive.google.com/file/d/1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4/view?usp=sharing ]] is submitted for review. 
-* The strategies there will apply to newer versions, so aside for the purpose of replication, I recommend the most current version.
 
+:: ''The strategies there will apply to newer versions, so aside for the purpose of replication, I recommend the most current version.''
+----
+__NOTOC__
 == ANNOUNCEMENTS ==
+----
 
-2021-January-25
+== 2021-May-07 ==
+
+Working version: [[ LTS 1.5.3.03 | https://drive.google.com/file/d/1JUq34HlAYI2lNjGvzdpE-qPERhujF6yJ/view?usp=sharing ]]
+
+* After more extensive testing, it appears matlab2020b and 2021a both run substantially slower. It is not clear why, so I am returning to matlab2019a, which should hopefully also resolve compatibility issues many centos7 users were having.
+
+* In 1.5.2 I recommended switching to the "newer" version of template matching. This is now the default
+*# The old version may be accessed by running with "v1" e.g.
+*#::::  <code>$ emClarity v1 templateSearch tiltN tomoN ref.mrc symmetry <gpuIDX></code>
+*# Previously the additional "CTF" CLI argument was needed for the newer template search - this is no longer the case, simply run:
+*#:::: <code>$ emClarity templateSearch tiltN tomoN ref.mrc symmetry <gpuIDX></code>
+*# '''This means you must have your CTF corrected tomograms. Since you have no metadata (subtomo.mat) then'''
+*#:::: <code>$ emClarity ctf 3d paramN.m templateSearch</code>
+*# The parameter ''Tmp_threshold''=300 previously returned 300 of your highest scoring peaks (after excluding surrounding voxels based on your ''particleRadius'', or if specified your ''Peak_mRadius''. If you wish to retain this behavior, you now need to add the ''Override_threshold_and_return_N_peaks ''=300. Otherwise, the new behavior is as follows:
+*##''Tmp_threshold''=300 will be taken as an estimate of the number of particles. 
+*## From this value a score threshold will be calculated that should result in fewer false positives (~10% of estimated) and allows for up to 2x estimated as this may vary tomo to tomo. If there are significant departures from Gaussian noise (''eg'' carbon edge), this may fail, hence the option to override.
+
+* the newer symmetry parameter is now enforced in all programs, and must be in your parameter file.
+** ''symmetry''=C1 [C2..CX,O,I]
+** other symmetrys may be added on request
+
+
+=== 2021-January-25 ===
 
 Working beta version: [[LTS 1.5.2.0 | https://drive.google.com/file/d/1O3izOZuqc_TlneWi0gyi2VqLqMcGWOzV/view?usp=sharing]]
 
 * See previous for minimum IMOD install, but you should prob use >= 4.11.0
 
 * recommend CTF corrected template matching (emClarity v2 templateSearch paramT.m tomo N ref sym gpuIDX CTF)
-    ** Note the CTF at the end, if omitted the contrast will be inverted and your search will fail
-    ** Note the sym in the above call is now (C1, C3, I, etc.) as symmetry=C3 in the parameter file
-    ** use_new_grid_search is enabled by default, so the search is constrained by symmetry automatically (i.e. for C3 180,10 will search 120,10)
-    ** emClarity ctf 3d paramT.m templateSearch, is used to create the tomograms for this process
-    ** The same command, but with phakePhasePlate=1 set will now produce the same size tomo as specified for templateSearch, but with a _filtered.rec suffix. This way you can more easily edit your template matching results. 
-    ** Resolution will be limited to the lower of (Nyquist, lowResCut) where lowResCut defaults to 28 if not specified in the param file.
+** Note the CTF at the end, if omitted the contrast will be inverted and your search will fail
+** Note the sym in the above call is now (C1, C3, I, etc.) as symmetry=C3 in the parameter file
+** use_new_grid_search is enabled by default, so the search is constrained by symmetry automatically (i.e. for C3 180,10 will search 120,10)
+** emClarity ctf 3d paramT.m templateSearch, is used to create the tomograms for this process
+** The same command, but with phakePhasePlate=1 set will now produce the same size tomo as specified for templateSearch, but with a _filtered.rec suffix. This way you can more easily edit your template matching results. 
+** Resolution will be limited to the lower of (Nyquist, lowResCut) where lowResCut defaults to 28 if not specified in the param file.
 
 * switched from Matlab 19a to 20b. See the MCR on the install page for instructions if needed
 
@@ -28,8 +53,7 @@ Working beta version: [[LTS 1.5.2.0 | https://drive.google.com/file/d/1O3izOZuqc
 Good luck!
 
 
-
-2020-June-10
+=== 2020-June-10 ===
 
 [[ LTS 1.5.1.0 | https://drive.google.com/file/d/1ddN6IiC3MBg8BvpnrgVX3ZBcwuypTAz7/view?usp=sharing ]] 
 
