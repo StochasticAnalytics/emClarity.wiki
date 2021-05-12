@@ -12,7 +12,8 @@ __NOTOC__
 
 == 2021-May-12 ==
 
-Working Beta: [[ LTS 1.5.3.05 | https://drive.google.com/file/d/1jpq82qn0nrLaWQzqoslLidMHHunTVqJK/view?usp=sharing ]]
+⚠️ Deployed files were not linking quite right. Working Beta: [[ LTS 1.5.3.06 | https://drive.google.com/file/d/1j5lPnH39UVre-pNWlC3IhNy2wMoCUdeY/view?usp=sharing ]]
+Not Working Beta: [[ LTS 1.5.3.05 | https://drive.google.com/fild/1jpq82qn0nrLaWQzqoslLidMHHunTVqJK/view?usp=sharing ]]
 
 Fixes several bugs and changes a couple of default options. We are currently testing from start to finish on several data sets, and should have a stable release by 1.5.3.10
 
