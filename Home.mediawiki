@@ -10,6 +10,37 @@ __NOTOC__
 == ANNOUNCEMENTS ==
 ----
 
+== 2021-May-12 ==
+
+Working Beta: [[ LTS 1.5.3.05 | https://drive.google.com/file/d/1jpq82qn0nrLaWQzqoslLidMHHunTVqJK/view?usp=sharing ]]
+
+Fixes several bugs and changes a couple of default options. We are currently testing from start to finish on several data sets, and should have a stable release by 1.5.3.10
+
+=== Bug fixes ===
+* changed the file path parsing in emClarity.m to be safe for directory names with dots
+* fix asymmetric unit randomization in templateSearch v2 that helps to reduce wedge bias by randmozing detected angles to one withing the symmetry group. Previously only worked with old symmetry operator and cyclic sym. Now works with new symmetry operator, CX, I,I2, O.
+:::: :warning: This symmetry is taken from your parameter file. The symmetry option on the CLI is now ignored, and will be removed in future versions. For now, leaving in place to not break scripts.
+
+* fixes file check on bead eraser model when not present
+
+* Many fixes to the suite of programs that support autoAlign, see commit log ( [[39210f8 | https://github.com/bHimes/emClarity/commit/39210f838c3e54c444b428f6a060b33f3470c1dd]] ) if you are curious
+
+:::: 🤿 autoAlign is now working very nicely on a wide array of data with or without beads. If you have beads, please add:
+:::: <code>autoAli_refine_on_beads=true</code>
+
+* For rectangular images, significant data loss is possible depending on the orientation of your tilt-axis. Fixes the bug that did not always correctly determine if a 90 degree pre-rotation would prevent data loss (by introducing a new empirical rather than analytical check.)
+
+=== Changed defaults ===
+
+* Since the default templateSearch now sets a threshold automatically, you can override this to get the original behavior 
+<code>Override_threshold_and_return_N_peaks=N</code>
+
+* The default option for bead erasure is before ctf correction - I still think it makes sense to do this after ctf correction, but haven't sorted out all the logic. If you want to test on your own data:
+<code>erase_beads_after_ctf=true</code>
+
+
+
+
 == 2021-May-07 ==
 
 Working version: [[ LTS 1.5.3.03 | https://drive.google.com/file/d/1JUq34HlAYI2lNjGvzdpE-qPERhujF6yJ/view?usp=sharing ]]
