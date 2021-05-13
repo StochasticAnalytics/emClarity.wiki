@@ -10,6 +10,12 @@ __NOTOC__
 == ANNOUNCEMENTS ==
 ----
 
+== 2021-May-13 ==
+
+* Minor changes to keep the files input to autoAlign unmodified. (tilt and modified stacks all end up in fixedStacks)
+
+[[ LTS 1.5.3.07 | https://drive.google.com/file/d/1Jwciefg7yKJv7B-EFGSKnIMWcXndm5F7/view?usp=sharing ]]
+
 == 2021-May-12 ==
 
 ⚠️ Deployed files were not linking quite right. Working Beta: [[ LTS 1.5.3.06 | https://drive.google.com/file/d/1j5lPnH39UVre-pNWlC3IhNy2wMoCUdeY/view?usp=sharing ]]
