@@ -10,6 +10,11 @@ __NOTOC__
 == ANNOUNCEMENTS ==
 ----
 
+== 2021-May-14 ==
+
+* Minor, print line errors in BH_eraseBeads. No need to update from 1.5.3.06/7. Use this if on older version.
+[[ LTS 1.5.3.08 | https://drive.google.com/file/d/1mtiik3K4_MAgnLO-n4IPQJcVljBqZ81Y/view?usp=sharing ]]
+
 == 2021-May-13 ==
 
 * Minor changes to keep the files input to autoAlign unmodified. (tilt and modified stacks all end up in fixedStacks)
