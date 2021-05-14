@@ -15,7 +15,8 @@ __NOTOC__
 * Minor, supersedes 1.5.3.08
 [[ LTS 1.5.3.09 | https://drive.google.com/file/d/1b_TxRs6XHPIivWLMPDGFHJP_hevHW5g_/view?usp=sharing ]]
 * Minor, print line errors in BH_eraseBeads. No need to update from 1.5.3.06/7. Use this if on older version.
- LTS 1.5.3.08 
+LTS 1.5.3.08 
+
 == 2021-May-13 ==
 
 * Minor changes to keep the files input to autoAlign unmodified. (tilt and modified stacks all end up in fixedStacks)
