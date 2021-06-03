@@ -10,6 +10,25 @@ __NOTOC__
 == ANNOUNCEMENTS ==
 ----
 
+== 2021-June-3 ==
+
+* fixes bug with bead removal inconsistency and for the case where no model exists
+* fixes helical alignment and enables symmetry around the helical axis
+:+1:  The helical axis must now be on Y (not Z) 
+* fixes incomplete commit from Jan 24 that set the alignment shape mask == fsc shape mask with hardcoded params. The equality is still true, however specifying the following will now modify your alignment mask.
+:point_down: default values shown
+```
+shape_mask_threshold=2.5
+shape_mask_lowpass=14
+```
+You can test a series of these masks by also specifying, then running
+```
+shape_mask_test=1
+emClarity fsc paramX.m X RawAlignment
+```
+This will save the shape mask in your FSC directory, including the lowpass and threshold in the file name
+:warning: Generally, a higher threshold will result in a tighter mask and increasing the lowpass may help to "re-capture" regions that are sometimes lost for flexible samples. This is fast to calculate, and should be easy to script.
+
 == 2021-May-14 ==
 
 * Minor, supersedes 1.5.3.08
