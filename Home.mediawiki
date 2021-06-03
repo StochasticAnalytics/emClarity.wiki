@@ -12,6 +12,7 @@ __NOTOC__
 
 == 2021-June-3 ==
 
+[[ vs 1.5.3.10 | https://drive.google.com/file/d/1V7neUF4_tbSgs3zvN82oA3mn5tJnUEYU/view?usp=sharing ]]
 * fixes bug with bead removal inconsistency and for the case where no model exists
 * fixes helical alignment and enables symmetry around the helical axis
 :+1:  The helical axis must now be on Y (not Z) 
