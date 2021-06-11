@@ -10,6 +10,21 @@ __NOTOC__
 == ANNOUNCEMENTS ==
 ----
 
+== 2021-June-11 ==
+
+[[ vs 1.5.3.11 | https://drive.google.com/file/d/1CsyVCUsSki14vLV954OjKfwmyB3YLJEE/view?usp=sharing ]]
+* fixes bug in 
+
+``` 
+emClarity avg
+```
+
+that now requires 
+
+```
+Raw_angleSearch
+```
+to be defined so the program knows to use helical or "regular" angular convention.
 == 2021-June-3 ==
 
 [[ vs 1.5.3.10 | https://drive.google.com/file/d/1V7neUF4_tbSgs3zvN82oA3mn5tJnUEYU/view?usp=sharing ]]
