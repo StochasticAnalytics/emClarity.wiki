@@ -24,6 +24,7 @@ To make distribution of precompiled versions of emClarity easier, they are share
 - At the moment these are the same. Version 1.5.3 is now considered stable
 
 Current stable version: [[ vs 1.5.3.11 | https://drive.google.com/file/d/1CsyVCUsSki14vLV954OjKfwmyB3YLJEE/view?usp=sharing ]]
+
 Working beta version:[[ vs 1.5.3.11 | https://drive.google.com/file/d/1CsyVCUsSki14vLV954OjKfwmyB3YLJEE/view?usp=sharing ]]
 
 ## Compiling from source 
