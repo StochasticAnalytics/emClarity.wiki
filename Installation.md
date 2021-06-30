@@ -20,9 +20,11 @@
 To make distribution of precompiled versions of emClarity easier, they are shared via google drive. The naming format of the binary and the run script are emClarity_1_X_X and emClarity_1_X_X_v19a. The latter specifies the required version of the MATLAB compiler runtim. This are in a zipped folder, in the bin directory, alongside all the same same tutorial, suggested parameters, and useful scripts in the docs folder. The source code is no longer included, but if you want to work on it, use the git repo.
 
 ### Download links
-Current stable version: [[ emClarity_1_0_0| https://drive.google.com/open?id=1x9ZS8k6iLgi_5ACBs8hUrfSNDOu61WKc]]
 
-Working beta version: [[emClarity_1_5_2_0 | https://drive.google.com/file/d/1O3izOZuqc_TlneWi0gyi2VqLqMcGWOzV/view?usp=sharing]]
+- At the moment these are the same. Version 1.5.3 is now considered stable
+
+Current stable version: [[ vs 1.5.3.11 | https://drive.google.com/file/d/1CsyVCUsSki14vLV954OjKfwmyB3YLJEE/view?usp=sharing ]]
+Working beta version:[[ vs 1.5.3.11 | https://drive.google.com/file/d/1CsyVCUsSki14vLV954OjKfwmyB3YLJEE/view?usp=sharing ]]
 
 ## Compiling from source 
 
