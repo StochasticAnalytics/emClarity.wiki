@@ -5,6 +5,8 @@ The source code for the '''TUTORIAL''' included in your "docs" folder may be fou
 A '''PROTOCOL''' including trouble shooting from the Zhang lab using [[ vs 1.5.0.2 | https://drive.google.com/file/d/1k2RRWlKIljC2MYRO9Xc2d0EmWbD_ILn4/view?usp=sharing ]] is submitted for review. 
 
 :: ''The strategies there will apply to newer versions, so aside for the purpose of replication, I recommend the most current version.''
+
+A [[ '''Mailing List''' | https://groups.google.com/forum/#!forum/emclarity ]] hosted on google groups is a good place to search for common questions/answers and post new ones if needed.
 ----
 __NOTOC__
 == ANNOUNCEMENTS ==
