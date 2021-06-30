@@ -6,7 +6,7 @@ A '''PROTOCOL''' including trouble shooting from the Zhang lab using [[ vs 1.5.0
 
 :: ''The strategies there will apply to newer versions, so aside for the purpose of replication, I recommend the most current version.''
 
-A [[ '''Mailing List''' | https://groups.google.com/forum/#!forum/emclarity ]] hosted on google groups is a good place to search for common questions/answers and post new ones if needed.
+A  '''Mailing List''' hosted on google groups is a good place to [[ search for common questions/answers | https://groups.google.com/forum/#!forum/emclarity ]] and post new ones if needed.
 ----
 __NOTOC__
 == ANNOUNCEMENTS ==
