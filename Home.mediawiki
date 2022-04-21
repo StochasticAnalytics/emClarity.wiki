@@ -12,6 +12,25 @@ __NOTOC__
 == ANNOUNCEMENTS ==
 ----
 
+== 2022-April-20 ==
+
+[[ vs 1.6.1 | https://drive.google.com/file/d/18lhMvYQsGKCVMjEbIKSqE9HkgNxTqhE5/view?usp=sharing ]]
+
+'''Fixes''':
+
+* a bug that was breaking higher-order symmetry
+
+'''Adds''':
+
+* Supports Nvidia Ampere architecture natively. 
+* Now saves unmasked halfmaps for EMDB deposition (found in your FSC folder, labelled in obvi way)
+* Now saves XML FSC plot for upload to emdb
+
+'''Breaks''':
+
+* ⚠️ Requires upgrading to Matlab 2021a MRC ⚠️
+
+
 == 2021-June-11 ==
 
 [[ vs 1.5.3.11 | https://drive.google.com/file/d/1CsyVCUsSki14vLV954OjKfwmyB3YLJEE/view?usp=sharing ]]
