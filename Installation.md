@@ -60,7 +60,7 @@ unzip /path/to/download/MATLAB_Runtime_R2020b_Update_3_glnxa64.zip
 mkdir /path/to/local/install/matlab-2020b
 ./install -mode silent -agreeToLicense yes -destinationFolder /path/to/local/install/matlab-2019a
 ```
-**NOTE** that you add the suggested LD_LIBRARY_PATH variables directly to your emClarity_1_2_0_19a run script
+**NOTE** that you add the suggested LD_LIBRARY_PATH variables printed at the end of a successful MCR install directly to your emClarity_1_2_0_19a run script under the line "MCR_BASH." You also need to add the value for emClarity_ROOT as the directory where you installed.
 
 ### Checking the install 
 
